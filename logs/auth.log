@@ -1,0 +1,5 @@
+2026-01-20T10:12:30 INFO Auth service started
+2026-01-20T10:13:05 INFO Login request for user_id=42
+2026-01-20T10:13:20 ERROR Token validation failed for user_id=42
+2026-01-20T10:13:40 INFO Refresh token issued for user_id=42
+

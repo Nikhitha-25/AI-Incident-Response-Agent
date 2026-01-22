@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Investigate payment gateway timeouts",
+    "owner": "payment-oncall",
+    "priority": "HIGH",
+    "status": "OPEN",
+    "details": "Check payment.log ERROR entries around 2026-01-20T10:14:00 to 10:16:00 and coordinate with the external gateway."
+  },
+  {
+    "id": 2,
+    "title": "Review auth token validation errors",
+    "owner": "auth-oncall",
+    "priority": "MEDIUM",
+    "status": "OPEN",
+    "details": "Inspect auth.log ERROR entries for token validation failures and confirm impact on payment flows."
+  },
+  {
+    "id": 3,
+    "title": "Prepare incident summary for stakeholders",
+    "owner": "incident-commander",
+    "priority": "MEDIUM",
+    "status": "OPEN",
+    "details": "Summarize impact, timeline, and mitigations using alerts.json, metrics.csv, and chat.txt as evidence."
+  }
+]
